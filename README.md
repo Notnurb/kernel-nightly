@@ -1,10 +1,10 @@
 <img width="256" align="right" src="https://github.com/hermit-os/.github/blob/main/logo/hermit-logo.svg" />
 
-# Hermit Kernel — Nightly Channel
+# Prism Kernel — Nightly Channel (v0.0.1-ce2.0)
 
 [![Documentation](https://img.shields.io/badge/docs-latest-blue.svg)](https://hermit-os.github.io/kernel)
 ![Channel](https://img.shields.io/badge/channel-nightly-9cf)
-![Version](https://img.shields.io/badge/version-0.13.0--nightly-blue)
+![Version](https://img.shields.io/badge/version-0.0.1%20ce2.0-blue)
 ![License](https://img.shields.io/badge/license-MIT%2FApache--2.0-blue)
 [![Zulip Badge](https://img.shields.io/badge/chat-hermit-57A37C?logo=zulip)](https://hermit.zulipchat.com/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14645534.svg)](https://doi.org/10.5281/zenodo.14645534)
@@ -12,9 +12,9 @@
 > 🚀 **Just launched!** The Nightly channel of the Hermit kernel is now live.
 > It tracks the very latest development work and is rebuilt automatically every night.
 
-This is the **nightly** kernel of the [Hermit](https://github.com/hermit-os) unikernel project.
+This is the **nightly** channel of **Prism**, a Rust-based library operating system (unikernel).
 
-**Version:** `0.13.0-nightly`
+**Version:** `0.0.1-ce2.0`
 
 Nightly builds are automated snapshots of the development branch. They include the
 newest features and fixes, but also the newest bugs — use them when you want to
